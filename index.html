@@ -497,6 +497,51 @@
     margin-left: auto;
 }
 
+.contact-personnels
+{
+  margin-top: 10px;
+  margin-bottom: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1000px;
+}
+.contact-VC
+{
+  margin: 20px;
+  padding: 10px 20px;
+  background-color: #c4e1f69e;
+  border-radius: 10px;
+  display: inline;
+  position: relative;
+  min-height: 200px;
+}
+.contact-VC-name
+{
+  color:rgb(255, 0, 0);
+}
+.contact-VC-designation
+{
+  color:rgb(11, 181, 62);
+}
+.contact-VC-phonecolor
+{
+  color: rgba(0, 0, 0, 0.6);
+}
+.contact-VC-rolecolor
+{
+  color:rgba(0, 0, 0, 0.6);
+}
+.contact-VC-img
+{
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border-radius: 25px;
+}
+
 #footer
 {
     float: right;
@@ -972,6 +1017,68 @@
                 <div>
                     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15138.506931700073!2d73.8265555!3d18.4552494!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc295391fb3ffff%3A0x95c4a9af35168495!2sLightYear%20Industries!5e0!3m2!1sen!2sin!4v1729408403981!5m2!1sen!2sin" width="800" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>  
+            </div>
+        </section>
+
+        <section style="
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center ;
+        ">
+            <div style="font-size: 50px; margin-top: 50px;">
+                <b>Our Team</b>
+            </div>
+        
+            <div class="contact-personnels">
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Onkar Dahiwal</h4><br>
+                    <h5 class="contact-VC-designation">C.E.O <span style="color: black;">Co-founder</span></h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">+91-9545566333</h5><br>
+                    
+                    <img src="images/CMO.jpg" class="contact-VC-img">
+                </div>
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Abhimanyu Singh</h4><br>
+                    <h5 class="contact-VC-designation">C.T.O <span style="color: black;">Co-founder</span></h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">+91-9920466103</h5><br>
+                    
+                    <img src="images/CTO.jpg" class="contact-VC-img">
+                </div>
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Ajay Pore</h4><br>
+                    <h5 class="contact-VC-designation">Sales</h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">+91-9529541685</h5><br>
+                    <h5>Call for: </h5><h5 class="contact-VC-rolecolor">Product/Services rates, Order status</h5><br>
+                    <img src="images/DP.png" class="contact-VC-img">
+                </div>
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Sahil Padiyar</h4><br>
+                    <h5 class="contact-VC-designation">Design</h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">N/A</h5><br>
+                    <h5>Call for: </h5><h5 class="contact-VC-rolecolor">2D design of Door, Jali, Mandir, Plywood cutting, Acrylic cutting</h5><br>
+                    <img src="images/sahil.jpg" class="contact-VC-img">
+                </div>
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Venkatesh Satpute</h4><br>
+                    <h5 class="contact-VC-designation">Operations, Fabrication</h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">N/A</h5><br>
+                    <h5>Call for: </h5><h5 class="contact-VC-rolecolor">Order status, Fabrication&Assembly, Raw material inventory, Porter/Dunzo Handling</h5><br>
+                    <img src="images/vyenkatesh.jpg" class="contact-VC-img">
+                </div>
+        
+                <div class="contact-VC">
+                    <h4 class="contact-VC-name">Gaurav Dighe</h4><br>
+                    <h5 class="contact-VC-designation">Fabrication</h5><br>
+                    <h5>Phone: </h5><h5 class="contact-VC-phonecolor">N/A</h5><br>
+                    <h5>Call for: </h5><h5 class="contact-VC-rolecolor">Fabrication&Assembly, Porter/Dunzo Handling</h5><br>
+                    <img src="images/gaurav.jpg" class="contact-VC-img">
+                </div>
             </div>
         </section>
 
