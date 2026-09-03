@@ -83,6 +83,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>            
     <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Bruno+Ace+SC&family=Goldman:wght@400;700&family=Iceland&family=Megrim&family=Metal+Mania&family=Mina:wght@400;700&family=Nova+Cut&family=Nova+Square&family=Orbitron:wght@400..900&family=Roboto+Slab:wght@100..900&family=Rubik+Mono+One&family=Russo+One&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Saira+Stencil+One&family=Zen+Dots&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <style>
 #topribbon
@@ -269,102 +270,319 @@
     color: rgb(255, 255, 255);
 }
 
-.orderonline
-{
-    background-color: rgb(255, 255, 255);
-    padding: 50px;
-    display: flex;
-    flex-direction: column;
-}
-.orderonline> div:nth-child(1)
-{
-    display: flex;
-    width: 100%;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    font-family: Bruno Ace SC; 
-    color: rgb(0, 0, 0);
-}
-.orderonline> div:nth-child(2)
-{
-    margin-top: 20px;
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    justify-content: center;
-    align-items: center;
-    font-family: Saira Condensed;
-    font-weight: 600;
-}
-.orderonline> div:nth-child(2) a
-{
-    margin-left: 20px;
-    padding: 10px;
-    background-color: rgb(255, 157, 0);
-    color: white;
-    font-family: Saira Condensed;
-    font-weight: 600;
-    text-decoration: none;
-    border-radius: 10px;
+/* --- Why Choose Us Section --- */
+:root {
+    --whyus-color-bg: #FFFFFF;
+    --whyus-color-text: #111111;
+    --whyus-color-text-secondary: #666666;
+    --whyus-color-text-muted: #999999;
+    --whyus-color-accent: #e78b23;
+    --whyus-color-accent-hover: #d81d1d;
+    --whyus-color-section-alt: #F5F5F5;
+    --whyus-color-border: #E5E5E5;
+    --whyus-color-card-bg: #FFFFFF;
+    --whyus-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --whyus-border-radius: 8px;
+    --whyus-shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --whyus-shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+    --whyus-transition: 0.2s ease;
 }
 
+#why-choose-us {
+    font-family: var(--whyus-font-primary);
+    background-color: var(--whyus-color-section-alt);
+    padding: 80px 0;
+    box-sizing: border-box;
+    display: block;
+}
 
-.whyus
-{
-    padding: 50px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+#why-choose-us *,
+#why-choose-us *::before,
+#why-choose-us *::after {
+    box-sizing: border-box;
 }
-.whyus> div:nth-child(1)
-{
-    font-family: Bruno Ace SC; 
-}
-.whyus> div:nth-child(2)
-{
-    margin-top: 30px;
-    display: grid;
-    grid-template-columns: 1fr 2px 1fr;
-    width: 100%;
+
+#why-choose-us .container {
     max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
 }
-.whyus> div:nth-child(2)> div:nth-child(2)
-{
-    background-color: black;
+
+#why-choose-us .section-title {
+    font-family: var(--whyus-font-primary);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--whyus-color-text);
+    display: block;
+    line-height: 1.2;
 }
-.whyus> div:nth-child(2)> div:nth-child(1),
-.whyus> div:nth-child(2)> div:nth-child(3)
-{
-    margin-left: 20px;
-    margin-right: 20px;
+
+#why-choose-us .section-subtitle {
+    font-family: var(--whyus-font-primary);
+    font-size: 1.1rem;
+    text-align: center;
+    color: var(--whyus-color-text-secondary);
+    margin: 0 auto 48px auto;
+    max-width: 600px;
+    line-height: 1.6;
+    display: block;
+}
+
+#why-choose-us .whyus-comparison {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 64px;
+    border-radius: var(--whyus-border-radius);
+    overflow: hidden;
+    box-shadow: var(--whyus-shadow-md);
+}
+
+#why-choose-us .whyus-col {
+    flex: 1;
+    background: var(--whyus-color-card-bg);
+    padding: 40px 36px;
+    border: 1px solid var(--whyus-color-border);
+}
+
+#why-choose-us .whyus-col--old {
+    border-radius: var(--whyus-border-radius) 0 0 var(--whyus-border-radius);
+}
+
+#why-choose-us .whyus-col--new {
+    border-radius: 0 var(--whyus-border-radius) var(--whyus-border-radius) 0;
+}
+
+#why-choose-us .whyus-vs {
+    flex-shrink: 0;
+    width: 56px;
+    background: var(--whyus-color-section-alt);
+    border-top: 1px solid var(--whyus-color-border);
+    border-bottom: 1px solid var(--whyus-color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#why-choose-us .whyus-vs span {
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--whyus-color-text-muted);
+}
+
+#why-choose-us .whyus-col-header {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--whyus-color-border);
+}
+
+#why-choose-us .whyus-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 10px;
+}
+
+#why-choose-us .whyus-badge--old {
+    background: #F0F0F0;
+    color: var(--whyus-color-text-secondary);
+    margin-top: 10px;
+}
+
+#why-choose-us .whyus-badge--new {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Audiowide, sans-serif;
+    font-size: 25px;
+    line-height: 30px;
+    color: white;
+    background: black;
+    letter-spacing: -0.5px;
+    text-transform: none;
+    border-radius: 4px;
+}
+
+#why-choose-us .whyus-col-tagline {
+    font-size: 0.88rem;
+    color: var(--whyus-color-text-muted);
+    line-height: 1.4;
+    margin: 0;
+}
+
+#why-choose-us .whyus-steps {
     display: flex;
     flex-direction: column;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#why-choose-us .whyus-steps li {
+    display: flex;
     align-items: center;
-    row-gap: 20px;
-    font-family: Saira Condensed;
+    gap: 10px;
+    font-size: 0.88rem;
+    padding: 9px 12px;
+    border-radius: 6px;
+    margin: 0;
+}
+
+#why-choose-us .whyus-steps--old li {
+    color: var(--whyus-color-text-secondary);
+    background: #FAFAFA;
+}
+
+#why-choose-us .whyus-steps--new li {
+    color: var(--whyus-color-text);
+    background: rgba(231, 139, 35, 0.06);
+    font-weight: 500;
+}
+
+#why-choose-us .whyus-highlight {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--whyus-color-accent);
+    background: rgba(231, 139, 35, 0.12);
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+
+#why-choose-us .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 32px;
+    font-size: 1rem;
     font-weight: 600;
+    border-radius: var(--whyus-border-radius);
+    transition: all var(--whyus-transition);
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    outline: none;
 }
-.whyus> div:nth-child(2)> div:nth-child(1)> div:nth-child(1),
-.whyus> div:nth-child(2)> div:nth-child(3)> div:nth-child(1)
-{
-    width: 80%;
-    border-bottom: solid 2px black;
+
+#why-choose-us .btn-primary {
+    background-color: var(--whyus-color-accent);
+    color: #FFFFFF;
+}
+
+#why-choose-us .btn-primary:hover {
+    background-color: var(--whyus-color-accent-hover);
+    color: #FFFFFF;
+    transform: translateY(-1px);
+    box-shadow: var(--whyus-shadow-md);
+}
+
+#why-choose-us .whyus-features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+#why-choose-us .whyus-feature {
+    background: var(--whyus-color-card-bg);
+    border: 1px solid var(--whyus-color-border);
+    border-radius: var(--whyus-border-radius);
+    padding: 28px 24px;
     text-align: center;
+    transition: all var(--whyus-transition);
 }
-.whyus> div:nth-child(2)> div:nth-child(1)> div:nth-child(1)> div:nth-child(1),
-.whyus> div:nth-child(2)> div:nth-child(3)> div:nth-child(1)> div:nth-child(1)
-{
-    font-family: Saira Condensed;
-    color: black;
+
+#why-choose-us .whyus-feature:hover {
+    box-shadow: var(--whyus-shadow-md);
+    transform: translateY(-3px);
+    border-color: var(--whyus-color-accent);
 }
-.whyus> div:nth-child(2)> div:nth-child(1)> div:nth-child(1)> div:nth-child(2),
-.whyus> div:nth-child(2)> div:nth-child(3)> div:nth-child(1)> div:nth-child(2)
-{
-    font-family: Saira Condensed;
-    color: rgb(145, 145, 145);
+
+#why-choose-us .whyus-feature-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+    background: rgba(231, 139, 35, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#why-choose-us .whyus-feature-icon svg {
+    width: 24px;
+    height: 24px;
+    color: var(--whyus-color-accent);
+}
+
+#why-choose-us .whyus-feature h4 {
+    font-family: var(--whyus-font-primary);
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    color: var(--whyus-color-text);
+    display: block;
+    line-height: 1.3;
+}
+
+#why-choose-us .whyus-feature p {
+    font-family: var(--whyus-font-primary);
+    font-size: 0.82rem;
+    color: var(--whyus-color-text-secondary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    #why-choose-us .whyus-comparison {
+        flex-direction: column;
+        box-shadow: none;
+        gap: 0;
+    }
+
+    #why-choose-us .whyus-col--old {
+        border-radius: var(--whyus-border-radius) var(--whyus-border-radius) 0 0;
+        border-right: 1px solid var(--whyus-color-border);
+        border-bottom: none;
+    }
+
+    #why-choose-us .whyus-col--new {
+        border-radius: 0 0 var(--whyus-border-radius) var(--whyus-border-radius);
+    }
+
+    #why-choose-us .whyus-vs {
+        width: 100%;
+        height: 44px;
+        border-left: 1px solid var(--whyus-color-border);
+        border-right: 1px solid var(--whyus-color-border);
+        border-top: none;
+        border-bottom: none;
+    }
+
+    #why-choose-us .whyus-vs span {
+        writing-mode: horizontal-tb;
+    }
+
+    #why-choose-us .whyus-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    #why-choose-us .whyus-features {
+        grid-template-columns: 1fr;
+    }
 }
 
 .clinets
@@ -954,52 +1172,125 @@
             </div>
         </section>
 
-        <section class="orderonline" aria-labelledby="orderonline-heading">    
-            <div><h2 id="orderonline-heading">Prefer to Order Online?</h2></div>
-            <div>    
-                <h3>Order using a new online manufacturing tool with the most immersive ordering expirence on &nbsp<span style="font-family: Audiowide;">Design<span style="color: rgb(255,128,0);">To</span>Door</span></h3>&nbsp<a href="https://www.designtodoor.com">Order Now</a>
-            </div>
-        </section>
+        <!-- Why Choose Us Section -->
+        <section class="section section-alt" id="why-choose-us">
+            <div class="container">
+                <h2 class="section-title">Why Choose Lightyear Industries</h2>
+                <p class="section-subtitle">We've replaced a dozen painful steps with just five simple ones, featuring
+                    India's first fully interactive 3D bending preview.</p>
 
-        <section class="whyus" aria-labelledby="whyus-heading">        
-            <div><h2 id="whyus-heading">Why choose <span style="font-family: Audiowide;">Design<span style="color: rgb(255,128,0);">To</span>Door</span></h2></div>
-            <div>
-                <div>
-                    <div>
-                        <div><h3>Traditional Way</h3></div>
-                        <div>(Aam Jindagi)</div>
+                <div class="whyus-comparison">
+                    <!-- Traditional Way -->
+                    <div class="whyus-col whyus-col--old">
+                        <div class="whyus-col-header">
+                            <div class="whyus-badge whyus-badge--old">The Traditional Way</div>
+                            <p class="whyus-col-tagline">17 steps. Multiple vendors. Endless coordination.</p>
+                        </div>
+                        <ul class="whyus-steps whyus-steps--old">
+                            <li>Create Design</li>
+                            <li>Select Specifications</li>
+                            <li>Find Vendors For Raw Material</li>
+                            <li>Get Quotes</li>
+                            <li>Find Vendors For Machining</li>
+                            <li>Get Quotes</li>
+                            <li>Find Vendors For Post Processing</li>
+                            <li>Get Quotes</li>
+                            <li>Arrange Transport For Raw Material</li>
+                            <li>Coordinate Pick &amp; Drop For Raw Material</li>
+                            <li>Arrange Transport For Machined Product</li>
+                            <li>Verify Machined Product</li>
+                            <li>Coordinate Pick &amp; Drop For Machined Product</li>
+                            <li>Arrange Transport For Post Processed Product</li>
+                            <li>Verify Post Processed Product</li>
+                            <li>Coordinate Pick &amp; Drop For Post Processed Product</li>
+                            <li>Wait for delivery</li>
+                        </ul>
                     </div>
-                    <div>Create Design</div>
-                    <div>Select Specifications</div>
-                    <div>Find Vendors For Raw Material</div>
-                    <div>Get Quotes</div>
-                    <div>Find Vendors For Machining</div>
-                    <div>Get Quotes</div>
-                    <div>Find Vendors For Post Processing</div>
-                    <div>Get Quotes</div>
-                    <div>Arrange Transport For Raw Material</div>
-                    <div>Cordinate Pick & Drop  For Raw Material</div>
-                    <div>Arrange Transport For Machined Product</div>
-                    <div>Verify Machined Product</div>
-                    <div>Cordinate Pick & Drop  For Machined Product</div>
-                    <div>Arrange Transport For Post Processed Product</div>
-                    <div>Verify Post Processed Product</div>
-                    <div>Cordinate Pick & Drop  For Post Processed Product</div>
-                    <div>Wait for delivery</div>
+
+                    <!-- VS Divider -->
+                    <div class="whyus-vs">
+                        <span>VS</span>
+                    </div>
+
+                    <!-- Lightyear Industries Way -->
+                    <div class="whyus-col whyus-col--new">
+                        <div class="whyus-col-header">
+                            <div class="whyus-badge whyus-badge--new">
+                                <div
+                                    style="display: inline-block;width: 30px;height: 30px;background-color: black;overflow: hidden;">
+                                    <div
+                                        style="width: 5px;height: 100px;background-color: red;transform: translate(100%, -25%) rotate(30deg);">
+                                    </div>
+                                </div>
+                                LIGHT<span style="color: rgb(255,128,0); font-size: 25px;">YEAR</span>INDUSTRIES
+                            </div>
+                            <p class="whyus-col-tagline">5 simple steps. One platform. Zero hassle.</p>
+                        </div>
+                        <ul class="whyus-steps whyus-steps--new">
+                            <li>Create Design</li>
+                            <li>Select Specifications</li>
+                            <li>Get Instant Cost</li>
+                            <li>Place Order</li>
+                            <li>Wait for delivery <span class="whyus-highlight">That's it!</span></li>
+                        </ul>
+                        <a href="https://lightyear.industries" class="btn btn-primary"
+                            style="margin-top:32px;width:100%;justify-content:center;">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                            Try It Now — Get Instant Quote
+                        </a>
+                    </div>
                 </div>
 
-                <div></div>
-
-                <div>
-                    <div>
-                        <div><h3><span style="font-family: Audiowide; font-size: 30px;">Design<span style="color: rgb(255,128,0);">To</span>Door</span> Way</h3></div>
-                        <div>(Mentous Jindagi)</div>
+                <!-- Key differentiators -->
+                <div class="whyus-features">
+                    <div class="whyus-feature">
+                        <div class="whyus-feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <h4>Instant Quoting</h4>
+                        <p>Get a price in seconds, not days. No waiting, no back-and-forth.</p>
                     </div>
-                    <div>Create Design</div>
-                    <div>Select Specifications</div>
-                    <div>Get Instant Cost</div>
-                    <div>Place Order</div>
-                    <div>Wait for delivery</div>
+                    <div class="whyus-feature">
+                        <div class="whyus-feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 11 12 14 22 4" />
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                            </svg>
+                        </div>
+                        <h4>No Minimum Order</h4>
+                        <p>Order as few as 1 piece. No volume commitments, ever.</p>
+                    </div>
+                    <div class="whyus-feature">
+                        <div class="whyus-feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="1" y="3" width="15" height="13" />
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 8" />
+                                <circle cx="5.5" cy="18.5" r="2.5" />
+                                <circle cx="18.5" cy="18.5" r="2.5" />
+                            </svg>
+                        </div>
+                        <h4>Same Day Shipping</h4>
+                        <p>Fast turnaround with same-day dispatch on eligible orders.</p>
+                    </div>
+                    <div class="whyus-feature">
+                        <div class="whyus-feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23" />
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <h4>Lowest Rates</h4>
+                        <p>Industry-best pricing with no hidden fees. Guaranteed.</p>
+                    </div>
                 </div>
             </div>
         </section>
